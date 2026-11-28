@@ -25,6 +25,8 @@
 
 ## 📌 Мои проекты
 
+- **[KeyStore (КР4)](https://github.com/z1kax/kr4-js-shop)** - Интернет-магазин на JavaScript с динамической корзиной, сохранением в `localStorage` и переключением тем.
+  - 🔗 **[Живое демо](https://z1kax.github.io/kr4-js-shop/)**
 - **[KeyStore (КР3)](https://github.com/z1kax/kr3-responsive-shop)** - Адаптивный интернет-магазин клавиатур с интерактивными элементами (модальные окна, валидация форм, доступность) и оптимизацией производительности.
   - 🔗 **[Живое демо](https://z1kax.github.io/kr3-responsive-shop/)**
 - **[KeyStore (КР2)](https://github.com/z1kax/kr2-bootstrap-shop)** - Учебный интернет-магазин клавиатур на Bootstrap (адаптивная сетка, компоненты, локальное подключение).
